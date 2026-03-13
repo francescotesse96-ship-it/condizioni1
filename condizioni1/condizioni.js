@@ -3,7 +3,7 @@ let v=25;
 if (v<18) {
     console.log('insufficente');
 
-    }else if(v >= 1 && v < 21 ){
+    }else if(v >= 18 && v < 21 ){
 console.log('sufficente');
 
     }else if(v >= 21 && v < 24){
@@ -61,3 +61,6 @@ console.log('sufficente');
       
 //    console.log(valutazione);
    
+
+
+    
